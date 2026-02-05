@@ -14,8 +14,8 @@ public class ProjectLorenzo {
         System.out.println("Hello World!");
     }
     
-    public double Addition(double x, double y)
+    public double Subtraction(double x, double y)
     {
-        return x + y;
+        return x - y;
     }
 }
